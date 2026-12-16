@@ -1,0 +1,11 @@
+# Ignore embedded codebase repositories — track only the LLM wiki and workspace config
+pearson-api/
+payment-api/
+token-tiger-v1/
+token-tiger-cli-v1/
+tokentiger-collector-spa/
+tokentiger-embed-app/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
