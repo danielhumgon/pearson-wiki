@@ -4,7 +4,7 @@ scope: "architecture"
 repos: ["pearson-api", "payment-api", "token-tiger-v1", "token-tiger-cli-v1", "tokentiger-collector-spa", "tokentiger-embed-app"]
 source_files: []
 tags: ["index", "llms-txt", "navigation", "routing-table"]
-last_verified: "2026-12-16"
+last_verified: "2026-12-17"
 ---
 
 # Pearson / Token Tiger Engineering Wiki — Master Index
@@ -81,7 +81,7 @@ Fast routing map for LLMs and engineers entering this workspace. Start here to j
 | Page | Scope | Summary & Key Symbols |
 |---|---|---|
 | [`clients/token-tiger-v1.md`](./clients/token-tiger-v1.md) | `clients` | React 18 / Redux flagship studio: 13 routes, 5 Redux slices, Uppy/TUS thumbnailing, single-via-bulk & batch minting, Stripe & BCH modals, Monaco/OverType/PDF viewers, i18n, bugs. |
-| [`clients/token-tiger-cli-v1.md`](./clients/token-tiger-cli-v1.md) | `clients` | Node/Commander CLI: all 14 commands (`info`, `login`, `create-user`, `check-balance`, `create-collection`, `create-sharable-collection`, `show-collections`, `show-collection-tokens`, `export-token`, `create-token`, `create-bulk-tokens`, `append-bulk-tokens`, `show-bulk-batch`, `show-bulk-jobs`), `user-data/user.json`, `skills/token-tiger-cli/`. |
+| [`clients/token-tiger-cli-v1.md`](./clients/token-tiger-cli-v1.md) | `clients` | Node/Commander CLI: all 14 commands, global `--json` envelopes & `ERR_*` codes, `sharp` auto-thumbnails, credit pre-flight & `--detailed` balance, token policies, stdin manifests (`-m -`), `user-data/user.json`, `skills/token-tiger-cli/`. |
 | [`clients/tokentiger-collector-spa.md`](./clients/tokentiger-collector-spa.md) | `clients` | React 18 + CRA + Capacitor Android SPA (`share.tokentiger.com`): direct `window.SlpWallet` (`consumer-api`) hydration + 2 active `pearson-api` endpoints + dormant auth services. |
 | [`clients/tokentiger-embed-app.md`](./clients/tokentiger-embed-app.md) | `clients` | React 19 + CRA embeddable viewer: root `config.json` (`copy-config`) pattern, `HomePage`/`CollectionPage`/`TokenInfo`, 2 public `pearson-api` routes + IPFS gateway. |
 | [`clients/endpoint-usage-matrix.md`](./clients/endpoint-usage-matrix.md) | `clients` | Complete cross-reference of all 102 `pearson-api` + 20 `payment-api` REST + 7 JSON-RPC endpoints across all 4 clients and service-to-service callers. |
